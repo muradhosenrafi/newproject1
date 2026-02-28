@@ -1,0 +1,79 @@
+@media (max-width: 577px) {
+    .bannr h1 {
+    font-size: 35px;
+}
+.bannr p {
+    width: auto;
+}
+.view-pricing:hover i {
+    right: 0px;
+    display: none;
+}
+.banner-image {
+    padding-top: 40px;
+}
+.project .project-card .overlay {
+	display: none;
+}
+.project .p-card .overlay {
+	display: none;
+}
+.about h3 {
+	font-weight: 600;
+	font-size: 18px;
+	line-height: 25px;
+}
+.faq .title h2 {
+	font-weight: 600;
+	font-size: 20px;
+    padding-bottom: 10px;
+}
+.title h2 {
+	font-size: 17px;
+}
+.features {
+	background: #F4F6FC;
+	padding: 29px 0px;
+}
+.project {
+	padding: 60px 0px;
+}
+.about {
+	background: rgba(244, 246, 252, 1);
+	padding: 60px 0px;
+}
+.about .title h2 {
+	font-size: 45px;
+	line-height: 47px;
+}
+element {
+	text-align: center;
+}
+.title p {
+	padding: 29px 0px;
+    	text-align: center;
+}
+.about .title h2 {
+text-align: center
+}
+.faq .title a {
+	font-size: 13px;
+}
+.faq .accordion-button {
+	font-weight: 600;
+	font-size: 12px;
+}
+.faq .accordion-button span {
+	font-weight: 500;
+	font-size: 14px;
+	padding-right: 10px;
+}
+.faq {
+	padding-top: 66px;
+	padding-bottom: 128px;
+}
+.faq .accordion-body {
+	line-height: 21px;
+	padding: 0px 44px;
+}
+}
